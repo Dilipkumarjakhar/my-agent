@@ -1,0 +1,8 @@
+Error: HTTP 422 UNPROCESSABLE_ENTITY from Billing Sync API for invoice INV-2026-4819 (vendor: Northwind Logistics)
+Message: "Tax total mismatch: line tax sum 1840.00 does not match header taxAmount 1845.00; PO-9042 line 3 missing HSN/SAC code"
+Invoice date: 08 Dec 2026, due date: 15 Dec 2026, total amount: 12045.00 INR
+ERP export batch #884 failed at 09:14 UTC during automated nightly sync to SAP
+Priya checked PO-9042 in procurement and found line 3 was updated yesterday without a tax code
+Finance team needs this invoice cleared before the 15 Dec payment run or vendor payment will be delayed
+Ravi to check the rounding rule in the tax calculator service (BILL-412)
+No response yet from Northwind Logistics on whether they issued a revised PDF invoice

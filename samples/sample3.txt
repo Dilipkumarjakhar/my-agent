@@ -1,0 +1,7 @@
+invce INV-2026-5308 faild again in erp push!! status 500 internal err
+vendor SilverOak Catering sent pdf ok but xml feed has null gstin field...
+line 2 qty 15 * 420 = 6300 but total says 6450?? rounding or discount missing idk
+rohan looked briefly - maybe tax_mapper v2 broke after tuesday deploy
+finance cant pay this friday if not fixed, vendor already called twice
+need someone from dev to check logs, maybe Meera?? not sure if credit note needed
+

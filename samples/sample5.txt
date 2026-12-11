@@ -1,0 +1,4 @@
+Customer invoice failed to generate after last night's billing run for Horizon Retail.
+Finance says the total looks wrong and the ERP rejected it, but the raw error log was not attached.
+Payment deadline is coming up soon and nobody has been assigned to investigate yet.
+

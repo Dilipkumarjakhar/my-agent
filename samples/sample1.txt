@@ -1,0 +1,7 @@
+Error: HTTP 409 CONFLICT from Accounts Payable Sync for invoice INV-2026-5104 (vendor: Bluepine Freight)
+Message: "Duplicate vendorInvoiceNumber 'BPF-9918' already posted under voucher VCH-77310"
+Invoice date: 04 Dec 2026, due date: 18 Dec 2026, total amount: 48200.00 INR
+Ananya checked VCH-77310 in the ledger and confirmed Bluepine Freight submitted the same bill twice after a portal timeout
+Payment run for 18 Dec is on hold for this vendor until the duplicate flag is cleared
+Karan to cancel duplicate draft INV-2026-5104 and add an idempotency check on vendorInvoiceNumber (PAY-208)
+

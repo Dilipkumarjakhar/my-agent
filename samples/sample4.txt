@@ -1,0 +1,2 @@
+Error 400 on INV-2026-5402: customer tax ID format invalid, invoice rejected by e-invoice gateway.
+

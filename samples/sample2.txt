@@ -1,0 +1,7 @@
+Error: ERP Posting Failed (code FX_RATE_MISSING) for invoice INV-2026-5211 (vendor: CloudHarbor Systems)
+Message: "Cannot post USD invoice 3450.00 to INR entity IN01: daily exchange rate for 09 Dec 2026 not loaded"
+FX feed job FX-SYNC-09 timed out at 06:00 UTC waiting on the treasury rate endpoint
+Deepa confirmed the customer billing run completed, but the vendor settlement batch is blocked
+Month-end accrual close on 12 Dec may slip if USD invoices remain unposted
+Devika to manually load the 09 Dec treasury rate and rerun batch FX-SYNC-09 before 14:00 UTC (FIN-319)
+
